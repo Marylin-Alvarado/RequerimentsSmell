@@ -1,0 +1,7 @@
+{
+  "id": "b1e51034-6e66-4aa2-84b6-cb4cef725e6b",
+  "nombre": "Módulo de Extracción SGR - Grupo A",
+  "descripcion_base": "Sistema local para procesar archivos de audio de reuniones de ingeniería mediante Whisper y extraer requisitos de software automatizados usando Llama 3 bajo el estándar EARS.",
+  "estado": "Inicializado",
+  "fecha_creacion": "2026-06-17T21:43:28.774521Z"
+}
